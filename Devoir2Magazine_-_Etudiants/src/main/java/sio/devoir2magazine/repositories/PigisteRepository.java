@@ -28,7 +28,7 @@ public interface PigisteRepository extends JpaRepository <Pigiste,Integer>
     @Override
     List<Pigiste> findAll();
 
-    Pigiste findByNomPigiste(String nomPigiste);
+    List<Pigiste> findByNomPigiste(String nomPigiste);
 
 
 
